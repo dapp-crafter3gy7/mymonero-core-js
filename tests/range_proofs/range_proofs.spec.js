@@ -82,7 +82,7 @@ it("range_proofs", () => {
 		mixRing,
 		amount_keys,
 		[index],
-		monero_utils.d2s("0"),
+		"0",
 	);
 
 	expect(monero_utils.verRct(s, true, mixRing, kimg[0])).toEqual(true);
