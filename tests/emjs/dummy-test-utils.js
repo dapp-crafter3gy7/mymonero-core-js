@@ -27,7 +27,7 @@
 // THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 "use strict";
-const MyMoneroCoreCpp = require("./MyMoneroCoreCpp.js");
+const MyMoneroCoreCpp = require("../../cryptonote_utils/MyMoneroCoreCpp.js");
 
 var public_key =
 	"904e49462268d771cc1649084c35aa1296bfb214880fe2e7f373620a3e2ba597";
@@ -53,6 +53,7 @@ exports.OnceModuleReady = function(fn)
 MyMoneroCoreCpp().then(function(thisModule)
 {
 	Module = thisModule
+	exports.Module = Module
 	{
 		for (let fn of moduleReadyFns) {
 			fn(Module)
