@@ -38,7 +38,6 @@ mymonero_core_js.monero_txParsing_utils = require("./monero_utils/monero_txParsi
 mymonero_core_js.monero_sendingFunds_utils = require("./monero_utils/monero_sendingFunds_utils");
 mymonero_core_js.monero_requestURI_utils = require("./monero_utils/monero_requestURI_utils");
 mymonero_core_js.monero_keyImage_cache_utils = require("./monero_utils/monero_keyImage_cache_utils");
-mymonero_core_js.monero_wallet_locale = require("./monero_utils/monero_wallet_locale");
 mymonero_core_js.monero_paymentID_utils = require("./monero_utils/monero_paymentID_utils");
 mymonero_core_js.api_response_parser_utils = require("./hostAPI/response_parser_utils");
 //
